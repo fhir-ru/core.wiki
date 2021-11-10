@@ -1,15 +1,16 @@
-# МАНИФЕСТ FHIR Ru Core
-
 Группа экспертов и компаний, действующих в области информатизации здравоохранения, при поддержке HL7 Russia и Центральный научно-исследовательский институт организации и информатизации здравоохранения (НМИЦ ЦНИИОИЗ), инициируют создание рабочей группы HL7 FHIR Russia.
 
 Целью рабочей группы является создание национальной модели данных в области здравоохранения на основе международного стандарта FHIR (далее - FHIR Ru Core).  
 
-В соответствии со стандартом FHIR Ru Core представляет собой национальное руководство по реализации стандарта FHIR (implementation guide, IG или Руководство)  на территории Российской Федерации (https://www.hl7.org/fhir/implementationguide.html). Опыт иных стран:
-США http://hl7.org/fhir/us/core
-Австралия http://build.fhir.org/ig/hl7au/au-fhir-base/ 
-Дания https://hl7dk.github.io/dk-core/artifacts.html
-Швеция  http://fhir.ch/ig/ch-core 
-Италия  http://www.hl7.it/fhir/base/index.html 
+## Опыт дргугих стран
+
+В соответствии со стандартом FHIR Ru Core представляет собой национальное руководство по реализации стандарта FHIR (implementation guide, IG или Руководство)  на территории Российской Федерации (https://www.hl7.org/fhir/implementationguide.html). 
+Опыт иных стран:
+* США http://hl7.org/fhir/us/core
+* Австралия http://build.fhir.org/ig/hl7au/au-fhir-base/ 
+* Дания https://hl7dk.github.io/dk-core/artifacts.html
+* Швеция  http://fhir.ch/ig/ch-core 
+* Италия  http://www.hl7.it/fhir/base/index.html 
 
 
 ## Scope
